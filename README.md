@@ -17,7 +17,8 @@ Everything is in `src/data`, one file per section:
 | File | What it controls |
 | --- | --- |
 | `site.ts` | Name, email, phone, links, photo, colours, and which sections show and in what order |
-| `hero.ts` | First screen: intro and roles. Also which technologies are on the plug-in panel |
+| `hero.ts` | First screen: intro and roles |
+| `connections.ts` | The plug-in panel: which technology connects to which job or project |
 | `skills.ts` | Skill groups (these are also the globe) and tools |
 | `about.ts` | Bio, numbers, education, interests |
 | `experience.ts` | Jobs |
@@ -28,8 +29,8 @@ Everything is in `src/data`, one file per section:
 - **Colours:** change the three values in `colors` in `site.ts`. The whole site is built from them.
 - **Photo:** put a square image in `public/`, then set `photo: "/photo.jpg"` in `site.ts`. It appears in the centre
   of the globe.
-- **Connections:** the globe and plug-in panel work out where you used a skill from your content. If a job or
-  project mentions it, including in its `tech` list, they are connected.
+- **Connections:** edit `connections.ts`. Each line is a technology and the ids of the jobs and projects where you used
+  it. The globe follows it too; skills that are not in that file are looked up in your job and project text.
 - **Resume:** replace `public/resume.pdf`.
 - **Hide a section:** set `show: false` in `site.ts`.
 

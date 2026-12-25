@@ -14,7 +14,6 @@ export const experience = {
         "Full Stack Engineer and POD Leader on an enterprise real estate property management product used by large property management companies.",
       highlights: [
         "Built and maintained core platform features supporting approximately 1 million units, 2 million residents and 48,000 properties.",
-        "Integrated an LLM to parse resident documents such as PDFs and store them in vector databases for later retrieval.",
         "Developed backend APIs and services using Node.js, TypeScript and NestJS across a distributed monolith and 14 microservices.",
         "Led sprint estimations, reviewed pull requests, and broke features into backend, frontend and integration plans.",
         "Designed and integrated third-party systems, fulfillment partners and external applications for marketplace and digital fulfillment workflows.",

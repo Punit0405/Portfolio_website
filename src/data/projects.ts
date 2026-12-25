@@ -50,7 +50,6 @@ export const projects: { heading: string; intro: string; items: Project[] } = {
       details: [
         "Backend services in Node.js and NestJS across a distributed monolith and 14 microservices.",
         "RabbitMQ for internal messaging and Kafka for external event-driven integrations.",
-        "LLM-based parsing of resident documents into vector databases.",
         "Bulk import pipelines and resident checklists that streamline move-ins.",
       ],
       tech: ["Node.js", "NestJS", "React.js", "MongoDB", "SQL", "Kafka", "RabbitMQ", "Kubernetes", "n8n"],

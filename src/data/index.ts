@@ -6,4 +6,5 @@ export { skills } from "./skills";
 export { experience } from "./experience";
 export { performance } from "./performance";
 export { projects, type Project, type Art } from "./projects";
+export { panel } from "./connections";
 export { contact } from "./contact";
